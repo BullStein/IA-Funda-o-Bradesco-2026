@@ -1,0 +1,17 @@
+{
+     "animal": [
+          "ser"
+     ],
+     "monkey": [
+          "animal"
+     ],
+     "carlos": [
+          "humano"
+     ],
+     "humano": [
+          "animal"
+     ],
+     "ser": [
+          "algo"
+     ]
+}

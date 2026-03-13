@@ -1,0 +1,20 @@
+
+∈	Pertence a (elemento de um conjunto)	x ∈ A	"x pertence ao conjunto A"
+∉	Não pertence a	y ∉ A	"y não pertence ao conjunto A"
+⊂	Está contido em (subconjunto próprio)	B ⊂ A	"B está contido em A" (todos elementos de B estão em A, mas A é maior)
+⊆	Está contido ou é igual a	B ⊆ A	"B é subconjunto de A"
+⊃	Contém (superconjunto próprio)	A ⊃ B	"A contém B"
+⊇	Contém ou é igual a	A ⊇ B	"A contém ou é igual a B"
+∅	Conjunto vazio	∅ ⊆ A	"O conjunto vazio está contido em qualquer conjunto"
+
+?	Pergunta/Indagação	P?	"A proposição P é verdadeira?"
+⊢	Tautologia/Deduz-se	A ⊢ B	"De A se deduz B" (usado em lógica formal)
+⊨	Acarreta logicamente	A ⊨ B	"A implica logicamente B" (em todos os mundos onde A é verdade, B também é)
+∴	Portanto/Conclusão	A ∴ B	"A, portanto B" (usado em silogismos)
+∵	Porque/Já que	B ∵ A	"B, porque A" (indica a razão)
+
+NOT (¬)
+AND (∧)
+OR (∨)
+Implication (→)
+Biconditional (↔)a
